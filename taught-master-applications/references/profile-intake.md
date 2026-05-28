@@ -6,8 +6,8 @@ Use this before serious program selection, document planning, or timeline planni
 
 Ask only for:
 
-1. Target direction or uncertainty range: e.g. HCI, UX, service design, AI/product, education, business analytics, media, open.
-2. Source location for existing materials: CV, transcript, portfolio/project folder, Notion page, GitHub, website, or local application folder.
+1. Target direction or uncertainty range: e.g. business, social sciences, engineering, education, media, design, data, public policy, interdisciplinary, open.
+2. Source location for existing materials: CV, transcript, project folder, writing samples, portfolio if relevant, Notion page, GitHub, website, or local application folder.
 
 If the user has existing configured paths, inspect those before asking.
 
@@ -23,7 +23,7 @@ If the user has existing configured paths, inspect those before asking.
 | Language score | IELTS/TOEFL/PTE/Duolingo, target date if missing |
 | Work/project background | projects, internships, awards, publications, competitions |
 | Portfolio status | none / rough assets / website / PDF draft / polished |
-| Career goal | UX, product, service design, AI product, research, startup, industry, open |
+| Career goal | consulting, analytics, product, engineering, education, policy, media, research, startup, industry, open |
 | Constraints | deadline, family, location, visa/work, health, workload |
 | Existing school list | programs already known |
 

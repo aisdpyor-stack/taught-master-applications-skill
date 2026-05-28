@@ -1,32 +1,33 @@
 # Fit Rubric
 
-Use this rubric for taught master's programs where portfolio fit matters. Score each dimension 0-5, then explain the tradeoff in plain language.
+Use this rubric for taught master's programs. Score each dimension 0-5, then explain the tradeoff in plain language. Only score portfolio/sample fit when the program requires or clearly benefits from a portfolio, writing sample, project sample, or other evidence artifact.
 
 | Dimension | 0-1 | 2-3 | 4-5 |
 |---|---|---|---|
-| Field fit | Unrelated to user's direction | Adjacent field | Direct HCI/UX/interaction/AI design/EdTech fit |
-| Portfolio fit | No suitable work | Some transferable projects | Strong case-study alignment with requirements |
+| Field fit | Unrelated to user's direction | Adjacent field | Direct fit with target discipline and career goal |
+| Evidence fit | Current experiences weakly support the application | Some transferable evidence | Strong project, coursework, internship, research, writing, or professional evidence |
 | Requirement clarity | Requirements unclear | Some official details missing | Official page clearly states materials and format |
 | Feasibility | Deadline/cost/background unrealistic | Possible with gaps | Realistic timeline, materials, and eligibility |
-| Differentiation | User story would be generic | Some distinctive angle | Strong AI-native/product/design through-line |
-| ROI practicality | Cost/value mismatch | Unclear return | Cost, location, career path, and portfolio value make sense |
+| Differentiation | User story would be generic | Some distinctive angle | Clear and credible application angle |
+| ROI practicality | Cost/value mismatch | Unclear return | Cost, location, career path, and program value make sense |
+| Portfolio/sample fit | Not required or no suitable work | Some transferable work | Strong alignment with portfolio, writing, project sample, or evidence requirements |
 
 ## Priority Mapping
 
-- **A**: average 4+, no severe feasibility blocker, portfolio can be prepared convincingly.
+- **A**: average 4+, no severe feasibility blocker, materials can be prepared convincingly.
 - **B**: average 3+, useful option but has gaps or uncertainty.
-- **C**: below 3, severe blocker, or weak portfolio match.
+- **C**: below 3, severe blocker, or weak evidence/material match.
 
 ## Red Flags
 
-- Portfolio required but no current evidence artifacts can support the case.
-- Program is primarily fine art/fashion/architecture while user materials are product/HCI and cannot be reframed.
+- Required portfolio, writing sample, project sample, prerequisite, or professional evidence cannot be supported.
+- Program requires prerequisites, accreditation, studio/research preparation, or work experience the user cannot credibly show.
 - Tuition or living cost is high and career path is unclear.
-- Deadline is too close for a serious portfolio rebuild.
+- Deadline is too close for serious material preparation.
 - Official requirements cannot be found after reasonable checking.
 
 ## Strong Signals
 
-- Program explicitly welcomes interaction design, HCI, service design, digital product design, creative technology, AI and society, or educational technology.
-- Portfolio asks for process, research, iteration, problem framing, prototypes, or design rationale rather than only polished visuals.
-- User has a project that can show problem framing, user journey, AI system behavior, interface decisions, and reflection.
+- Program explicitly welcomes the user's academic/professional background or offers conversion-friendly routes.
+- Required materials ask for evidence the user can already support: coursework, internship, research, project, writing, portfolio, or professional output.
+- User has a clear through-line connecting past evidence, master's training, and future plan.

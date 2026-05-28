@@ -1,6 +1,6 @@
 # Reference Scout
 
-Use this when the user asks for examples, portfolios, official student work, Issuu, Pinterest, Xiaohongshu, Behance, or application references.
+Use this when the user asks for examples, official student work, writing/project samples, portfolios, Issuu, Pinterest, Xiaohongshu, Behance, or application references.
 
 ## Source Priority
 
@@ -16,10 +16,10 @@ Use this when the user asks for examples, portfolios, official student work, Iss
 
 | Source | Use for | Do not use for |
 |---|---|---|
-| Official pages | requirements, deadlines, tuition, portfolio prompts | visual style inspiration |
+| Official pages | requirements, deadlines, tuition, material prompts | visual style inspiration |
 | Graduate showcase | what the school celebrates | exact admission formula |
-| Student portfolios | case structure and depth | guaranteed acceptance standards |
-| Issuu | PDF pacing, page count, case-study layout | official requirements |
+| Student portfolios / project samples | case structure and depth | guaranteed acceptance standards |
+| Issuu | PDF pacing, report/portfolio layout | official requirements |
 | Pinterest | moodboard, diagrams, layout inspiration | evidence or admissions claims |
 | Xiaohongshu | applicant experience, pitfalls, timeline | verified requirements unless linked to official pages |
 
@@ -28,37 +28,42 @@ Use this when the user asks for examples, portfolios, official student work, Iss
 Official:
 
 ```text
-site:school.edu program name portfolio requirements
+site:school.edu program name application requirements
 site:school.edu program name graduate showcase
 site:school.edu program name student work
+site:school.edu program name writing sample
+site:school.edu program name personal statement
 ```
 
 Issuu:
 
 ```text
-site:issuu.com "UX design portfolio"
-site:issuu.com "interaction design portfolio"
-site:issuu.com "service design portfolio"
-site:issuu.com "HCI portfolio"
+site:issuu.com "master application portfolio"
+site:issuu.com "business analytics project portfolio"
+site:issuu.com "public policy writing sample"
+site:issuu.com "media management portfolio"
+site:issuu.com "design portfolio application"
 ```
 
 Pinterest:
 
 ```text
-UX design portfolio case study
-service design blueprint portfolio
-customer journey map portfolio
-interaction design portfolio case study
+graduate portfolio layout
+application portfolio case study
+project report layout
+statement of purpose planning board
+study plan template graduate school
 ```
 
 Xiaohongshu:
 
 ```text
-UAL UXD 作品集
-RCA Service Design 作品集
-HCI 作品集 留学
-交互设计 留学 作品集
-服务设计 作品集 申请
+授课型硕士 申请 时间线
+留学 文书 SOP 经验
+商科硕士 申请 选校
+传媒硕士 申请 文书
+教育硕士 申请 经验
+设计硕士 作品集 申请
 ```
 
 ## Output

@@ -9,15 +9,15 @@ Use these structures for reports, Notion pages, CSV exports, or local Markdown i
 | Program | Official program name |
 | School | University or institution |
 | Country/City | Location |
-| Degree | MSc / MA / MDes / MFA / other |
-| Track | HCI / UX / interaction design / AI design / creative tech / EdTech / other |
+| Degree | MSc / MA / MDes / MFA / MEd / MPP / professional master / other |
+| Track | Business / social sciences / engineering / education / media / design / data / public policy / interdisciplinary / other |
 | URL | Official program page |
 | Intake | Year and term |
 | Deadline | Official deadline or `待官网确认` |
 | Duration | Length and full-time/part-time mode |
 | Tuition | International tuition or `待官网确认` |
-| Portfolio | Required / Optional / Not required / Unclear |
-| Portfolio Format | PDF/site/slides/video/page count/file size/prompt |
+| Portfolio/Sample | Required / Optional / Not required / Unclear |
+| Portfolio/Sample Format | PDF/site/slides/video/writing sample/project sample/page count/file size/prompt |
 | Fit | A / B / C |
 | Recommended Projects | User projects to feature |
 | Gap | Missing artifacts or eligibility questions |
@@ -52,12 +52,12 @@ Use these structures for reports, Notion pages, CSV exports, or local Markdown i
 
 ## 快速决策表
 
-| Fit | Program | Country | Portfolio | Deadline | Why |
+| Fit | Program | Country | Key Materials | Deadline | Why |
 |---|---|---|---|---|---|
 
-## 作品集策略
+## 材料策略
 
-| Project | Role | Best-fit Programs | Missing Assets | Showcase Decision |
+| Evidence | Role | Best-fit Programs | Missing Assets | Use Decision |
 |---|---|---|---|---|
 
 ## A Candidates
@@ -65,10 +65,10 @@ Use these structures for reports, Notion pages, CSV exports, or local Markdown i
 ### [Program] - [School]
 - URL:
 - Degree / duration:
-- Portfolio requirement:
+- Portfolio/sample requirement:
 - Tuition / deadline:
 - Why it fits:
-- Recommended portfolio angle:
+- Recommended material angle:
 - Gaps:
 - Next action:
 
@@ -91,7 +91,7 @@ Use these structures for reports, Notion pages, CSV exports, or local Markdown i
 |---|---|---|---|
 ```
 
-## Portfolio Case Outline
+## Portfolio / Sample Outline
 
 ```markdown
 ## [Project Name]
@@ -101,7 +101,7 @@ Use these structures for reports, Notion pages, CSV exports, or local Markdown i
 - User role:
 - Problem and audience:
 - Process evidence:
-- AI/product/design contribution:
+- Key contribution:
 - Outcome or prototype evidence:
 - Reflection:
 - Assets needed:
@@ -131,7 +131,7 @@ Use these structures for reports, Notion pages, CSV exports, or local Markdown i
 - Evidence to avoid:
 - Missing information:
 
-## Portfolio Strategy if relevant
+## Portfolio / Sample Strategy if relevant
 - Required:
 - Recommended cases:
 - Missing assets:

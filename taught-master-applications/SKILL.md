@@ -13,12 +13,11 @@ Help the user apply to taught master's programs from first uncertainty to submit
 Use this skill for requests like:
 - "找授课型硕士项目"
 - "规划英国/欧洲/港新/澳洲硕士申请"
-- "偏作品集的 HCI/UX/AI design 项目"
 - "帮我看这个 MSc/MA/MDes 值不值得申"
 - "我的背景适合哪些授课硕"
 - "帮我做文书主线和申请时间规划"
-- "我的项目能投哪些需要 portfolio 的硕士"
-- "把项目作品集和学校要求匹配一下"
+- "我的背景适合商科/社科/工科/教育/传媒/设计/交叉学科里的哪些项目"
+- "这个项目需要作品集或 writing sample，帮我规划材料"
 
 ## Operating Principles
 
@@ -46,7 +45,7 @@ Use this skill for requests like:
    - **Execution tracker**: maintain local or Notion-ready application status and next actions.
    - **Application pack**: produce program-specific material strategy and checklist.
 4. Gather minimal context:
-   - Target field: HCI, UX, interaction design, AI design, creative technology, EdTech, digital media, service design, or open.
+   - Target field: business, social sciences, engineering, education, media, design, data, public policy, interdisciplinary, or open.
    - Target regions: UK, EU, US, Canada, Australia, Singapore, Hong Kong, or open.
    - Intake/timeline and budget preference if relevant.
    - Academic/profile sources and portfolio/project source paths if relevant.
@@ -72,11 +71,12 @@ Use `references/workflow-map.md` to choose the right module. Do not expose the f
 When searching the web, use current official pages and cite links. Search with combinations such as:
 
 ```text
-site:edu OR site:ac.uk MSc HCI portfolio requirements
-MA interaction design portfolio requirements international students
-MDes human computer interaction portfolio deadline tuition
-MSc creative technology AI design portfolio taught master
-educational technology MSc design portfolio human AI interaction
+site:edu OR site:ac.uk taught master application requirements international students
+MSc business analytics international students deadline tuition SOP CV
+MA media management international students application requirements
+MEd education technology taught master requirements personal statement
+MPP public policy data analytics master requirements writing sample
+MDes design portfolio requirements international students
 ```
 
 For each promising program, extract:
@@ -107,9 +107,9 @@ When the user wants AI to collect portfolio projects:
    - Missing artifacts to create.
    - Best-fit program categories.
    - Showcase/archive decision.
-4. Favor a coherent AI-native product/design narrative over a chronological list.
+4. Favor a coherent application narrative over a chronological list.
 
-Good portfolio anchors may include AI/product projects, HCI decision-support interfaces, educational technology, robotics, interaction design, service blueprinting, and evidence-based AI writing/support tools, but verify each claim from current materials before using it.
+Good evidence anchors may include coursework, internships, research reports, data projects, policy memos, product or engineering projects, education/media work, design portfolios, writing samples, and professional outputs, but verify each claim from current materials before using it.
 
 ## Reference Scout Workflow
 

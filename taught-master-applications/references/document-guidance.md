@@ -35,7 +35,7 @@ Before drafting, make a table:
 
 | Claim | Evidence | Source | Can use? | Gap |
 |---|---|---|---|---|
-| User is suited for HCI/UX/service design | AI study-abroad assistant, Q-MATE, UX research keywords | local files | Yes | Need clearer role/outcome |
+| User is suited for target field | Relevant coursework, internship, research, project, writing, or professional evidence | local files / user statement | Yes | Need clearer role/outcome |
 
 Every major claim in a document should map to evidence.
 
@@ -62,7 +62,7 @@ Then produce:
 - Make the writing detailed and polished, but keep the factual spine fixed.
 - Prefer precise project evidence over broad passion claims.
 - Use English for final overseas application drafts unless the user requests Chinese planning notes.
-- For design/HCI programs, show reflection, process, and decision-making, not just outcomes.
+- For portfolio or project-sample programs, show reflection, process, and decision-making, not just outcomes.
 - For non-portfolio professional programs, show academic readiness, employability logic, and fit with curriculum.
 
 ## Output Template
