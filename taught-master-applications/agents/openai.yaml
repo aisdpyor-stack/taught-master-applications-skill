@@ -1,0 +1,4 @@
+interface:
+  display_name: "Taught Master Applications"
+  short_description: "Plan taught master applications end to end"
+  default_prompt: "Help me find and plan taught master applications, including documents and timeline"
