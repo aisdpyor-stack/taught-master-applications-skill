@@ -1,5 +1,7 @@
 # 授课型硕士申请 AI Skill · 示例展示页
 
+![Workflow](https://raw.githubusercontent.com/sznnnnn/taught-master-applications-skill/main/assets/notion/workflow.svg)
+
 <callout icon="🎓" color="blue_bg">
 	这是一个**模拟案例**，用于展示 skill 的实际效果。所有申请者信息、项目经历、分数和目标方向均为虚构，不对应任何真实个人。
 </callout>
@@ -21,6 +23,8 @@
 ---
 
 ## Step 1 · 用户先填 Markdown 资料表
+
+![Intake Form Preview](https://raw.githubusercontent.com/sznnnnn/taught-master-applications-skill/main/assets/notion/intake-preview.svg)
 
 为了减少来回问答，skill 会先生成一份资料表。
 
@@ -173,6 +177,8 @@ assets/templates/授课硕申请资料表.md
 
 ## Step 7 · Tracker 示例
 
+![Tracker Preview](https://raw.githubusercontent.com/sznnnnn/taught-master-applications-skill/main/assets/notion/tracker-preview.svg)
+
 | Program | Priority | Status | Deadline | Language | Portfolio | Next Action |
 |---|---|---|---|---|---|---|
 | UAL MA UXD | A | Researching | 待官网确认 | IELTS 7.5 likely OK, check writing | Required | 查 portfolio prompt |
@@ -202,4 +208,3 @@ assets/templates/授课硕申请资料表.md
 - 不替代官网核查。
 - 不编造经历、分数、奖项或项目成果。
 - 小红书 / Pinterest / Issuu 只作为经验和表达参考，不作为官方要求。
-

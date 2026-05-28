@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760">
+  <rect width="1400" height="760" fill="#F8FAFC"/>
+  <text x="80" y="90" font-family="Inter, Arial" font-size="38" font-weight="700" fill="#111827">Application Tracker Preview</text>
+  <text x="80" y="132" font-family="Inter, Arial" font-size="19" fill="#6B7280">A practical table for program status, risks, and next actions.</text>
+  <rect x="80" y="185" width="1240" height="430" rx="18" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <g font-family="Inter, Arial" font-size="16">
+    <rect x="80" y="185" width="1240" height="58" rx="18" fill="#111827"/>
+    <text x="108" y="222" fill="#FFFFFF" font-weight="700">Program</text>
+    <text x="360" y="222" fill="#FFFFFF" font-weight="700">Priority</text>
+    <text x="500" y="222" fill="#FFFFFF" font-weight="700">Status</text>
+    <text x="690" y="222" fill="#FFFFFF" font-weight="700">Risk</text>
+    <text x="970" y="222" fill="#FFFFFF" font-weight="700">Next Action</text>
+    <g fill="#111827">
+      <text x="108" y="292">UAL MA UXD</text><text x="360" y="292">A</text><text x="500" y="292">Researching</text><text x="690" y="292">Portfolio + video task</text><text x="970" y="292">Check prompt</text>
+      <text x="108" y="362">Polimi Digital &amp; Interaction</text><text x="360" y="362">A-/B+</text><text x="500" y="362">Researching</text><text x="690" y="362">Admission ranking</text><text x="970" y="362">Verify call</text>
+      <text x="108" y="432">Newcastle HCI</text><text x="360" y="432">B+</text><text x="500" y="432">Researching</text><text x="690" y="432">Technical fit</text><text x="970" y="432">Check modules</text>
+      <text x="108" y="502">RCA Service Design</text><text x="360" y="502">Stretch</text><text x="500" y="502">Watch</text><text x="690" y="502">High cost</text><text x="970" y="502">ROI check</text>
+    </g>
+    <g stroke="#E5E7EB" stroke-width="1">
+      <line x1="80" y1="314" x2="1320" y2="314"/><line x1="80" y1="384" x2="1320" y2="384"/><line x1="80" y1="454" x2="1320" y2="454"/>
+    </g>
+  </g>
+</svg>

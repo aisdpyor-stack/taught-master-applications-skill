@@ -2,6 +2,19 @@
 
 一个面向授课型硕士申请的 Codex Skill，覆盖选校、文书、时间规划、作品集策略、参考案例和申请追踪。
 
+![Workflow](assets/notion/workflow.svg)
+
+## 亮点
+
+| 模块 | 产出 |
+|---|---|
+| 资料表 | 用户先填 Markdown，减少来回问答 |
+| 申请画像 | 方向、预算、地区、GPA、语言、材料状态 |
+| 项目筛选 | longlist / shortlist / A-B-C 优先级 |
+| 文书规划 | SOP、PS、motivation letter、CV、推荐信素材 |
+| 时间线 | 按入学季和 deadline 倒排任务 |
+| Tracker | Markdown / CSV / Notion-ready |
+
 ## 适合谁
 
 - 想申请 MSc / MA / MDes / MFA / professional master's 的用户
@@ -46,4 +59,3 @@ Skill 会先给两个入口：
 - 不代写虚假文书，不编经历。
 - Notion 不是硬依赖；无法授权时会自动落本地文件。
 - 非官网内容，如小红书、Pinterest、Issuu，只作为经验和表达参考。
-
