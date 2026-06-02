@@ -1,0 +1,56 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">从资料表到申请输出</title>
+  <desc id="desc">Notion 风格的资料表到输出转换图。</desc>
+  <rect width="1280" height="720" fill="#F7F6F3"/>
+  <g font-family="Inter, PingFang SC, Microsoft YaHei, Arial, sans-serif">
+    <text x="72" y="84" fill="#37352F" font-size="48" font-weight="900">填一次，后面反复复用</text>
+    <text x="72" y="126" fill="#787774" font-size="21">空白项会变成下一步任务，而不是继续追问十几轮。</text>
+
+    <g transform="translate(72 172)">
+      <rect width="472" height="466" rx="26" fill="#FFFFFF" stroke="#E9E5DC"/>
+      <text x="32" y="58" fill="#37352F" font-size="26" font-weight="900">授课硕申请资料表.md</text>
+      <text x="32" y="90" fill="#787774" font-size="16">本地文件 · 可留空 · 可持续更新</text>
+      <g font-size="16" font-weight="760">
+        <rect x="32" y="128" width="408" height="44" rx="10" fill="#F7F6F3" stroke="#E9E5DC"/>
+        <text x="52" y="156" fill="#37352F">目标入学季：[填写 / 不确定]</text>
+        <rect x="32" y="188" width="408" height="44" rx="10" fill="#F7F6F3" stroke="#E9E5DC"/>
+        <text x="52" y="216" fill="#37352F">地区偏好：[英国 / 港新 / 欧洲 / 开放]</text>
+        <rect x="32" y="248" width="408" height="44" rx="10" fill="#F7F6F3" stroke="#E9E5DC"/>
+        <text x="52" y="276" fill="#37352F">方向：[理工 / 数据 / 教育 / 交叉]</text>
+        <rect x="32" y="308" width="408" height="44" rx="10" fill="#F7F6F3" stroke="#E9E5DC"/>
+        <text x="52" y="336" fill="#37352F">材料：[成绩单 / CV / 项目 / 论文]</text>
+        <rect x="32" y="368" width="408" height="44" rx="10" fill="#FFF4E8" stroke="#F0D5B5"/>
+        <text x="52" y="396" fill="#A35A00">待确认：[预算 / 语言 / deadline]</text>
+      </g>
+    </g>
+
+    <path d="M574 404H658" stroke="#D9D6CF" stroke-width="4"/>
+    <path d="M658 404L638 392V416L658 404Z" fill="#D9D6CF"/>
+
+    <g transform="translate(692 172)">
+      <rect width="516" height="466" rx="26" fill="#FFFFFF" stroke="#E9E5DC"/>
+      <text x="32" y="58" fill="#37352F" font-size="26" font-weight="900">生成 6 类申请对象</text>
+      <text x="32" y="90" fill="#787774" font-size="16">已知 / 假设 / 待确认 分开记录</text>
+      <g font-size="15" font-weight="780">
+        <rect x="32" y="130" width="218" height="84" rx="16" fill="#EDF3FF"/>
+        <text x="56" y="164" fill="#2F5FD0" font-size="21" font-weight="900">申请画像</text>
+        <text x="56" y="190" fill="#5F5E58">目标、限制、风险</text>
+        <rect x="266" y="130" width="218" height="84" rx="16" fill="#FFF4E8"/>
+        <text x="290" y="164" fill="#A35A00" font-size="21" font-weight="900">证据地图</text>
+        <text x="290" y="190" fill="#5F5E58">经历、证明、缺口</text>
+        <rect x="32" y="240" width="218" height="84" rx="16" fill="#EDF7ED"/>
+        <text x="56" y="274" fill="#2F7D32" font-size="21" font-weight="900">项目表</text>
+        <text x="56" y="300" fill="#5F5E58">A/B/C 优先级</text>
+        <rect x="266" y="240" width="218" height="84" rx="16" fill="#F6F0FF"/>
+        <text x="290" y="274" fill="#6E4BB6" font-size="21" font-weight="900">文书与 CV</text>
+        <text x="290" y="300" fill="#5F5E58">预览、确认、导出</text>
+        <rect x="32" y="350" width="218" height="84" rx="16" fill="#EFF7F7"/>
+        <text x="56" y="384" fill="#2A7B7B" font-size="21" font-weight="900">时间线</text>
+        <text x="56" y="410" fill="#5F5E58">本周、两周、截止</text>
+        <rect x="266" y="350" width="218" height="84" rx="16" fill="#FDEBEC"/>
+        <text x="290" y="384" fill="#B23B47" font-size="21" font-weight="900">申请包</text>
+        <text x="290" y="410" fill="#5F5E58">清单与确认点</text>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -76,3 +76,15 @@ For every reference, capture:
 - What to learn.
 - What not to copy.
 - Which user project it helps.
+
+## Evidence Levels
+
+- `官网已核查`: information directly confirmed on official school/program/admissions pages.
+- `二级来源-仅参考`: information from showcases, public student sites, Issuu, Behance, Pinterest, Xiaohongshu.
+- `待官网确认`: any requirement/deadline/tuition/language claim that is not yet confirmed on official pages.
+
+## Citation Format
+
+When returning a table or report, add one compact citation line per key claim:
+
+`[claim] - [source type] - [link or source name] - [checked date: YYYY-MM-DD] - [evidence level]`

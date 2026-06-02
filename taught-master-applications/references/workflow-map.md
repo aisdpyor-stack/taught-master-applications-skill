@@ -1,6 +1,28 @@
 # Workflow Map
 
-This skill has six user-facing workflows. Pick the smallest workflow that matches the user's request, but keep the others available as next steps.
+This skill has connected user-facing workflows. Pick the smallest workflow that matches the user's request, but keep the others available as next steps.
+
+## Application OS Layers
+
+Keep outputs connected across these layers:
+
+| Layer | Output object | Purpose |
+|---|---|---|
+| Profile | Applicant snapshot | Stable background, goals, constraints, preferences, scores, and unknowns |
+| Evidence | Evidence map | Coursework, projects, writing, internships, research, portfolio, and proof gaps |
+| Program pool | Program inbox / shortlist | Official links, A/B/C priority, requirements, tuition, deadlines, and risks |
+| Document plan | SOP/PS/CV strategy | Narrative spine, evidence choices, prompts, CV mode, and missing facts |
+| Timeline | Deadline tracker | Official deadlines, internal dates, weekly tasks, and verification tasks |
+| Application pack | Program-specific pack | Materials, portal notes, file status, open questions, and next actions |
+
+## 0. Degree Route Triage
+
+Use when the user says "study abroad", "留学申请", "本科申请", "PhD", "research master", "offer 比较", or is unsure which route to choose. Read `degree-routes.md` and output:
+
+- route: undergraduate / taught master / research master / PhD / offer comparison
+- what changes because of this route
+- next workflow to run
+- one next question if needed
 
 ## 1. Application Orientation
 
@@ -12,7 +34,17 @@ Use when the user is unsure. Output:
 - first school-search strategy
 - one next question
 
-## 2. Program Scout
+## 2. Evidence Map
+
+Use when the user has scattered experiences, is unsure what they can apply for, or needs stronger positioning before school selection. Output:
+
+- ability nodes
+- proof artifacts
+- search keywords
+- best-fit program categories
+- gaps and next 7 days
+
+## 3. Program Scout
 
 Use when finding or comparing programs. Output:
 
@@ -22,7 +54,7 @@ Use when finding or comparing programs. Output:
 - tuition/deadline/materials
 - risks and next actions
 
-## 3. Document Strategy
+## 4. Document Strategy
 
 Use for SOP, PS, motivation letter, CV, study plan, short answers, scholarship, or recommendation materials. Output:
 
@@ -32,7 +64,16 @@ Use for SOP, PS, motivation letter, CV, study plan, short answers, scholarship, 
 - outline or draft plan
 - missing facts
 
-## 4. Timeline Planner
+For CV creation, anonymization, or program-specific tailoring, use `cv-generation-workflow.md` before drafting. Output:
+
+- CV mode
+- privacy level
+- evidence-to-section map
+- section order
+- draft or DOCX deliverable
+- residual privacy / evidence risks
+
+## 5. Timeline Planner
 
 Use when deadlines or application workload matter. Output:
 
@@ -42,7 +83,7 @@ Use when deadlines or application workload matter. Output:
 - blockers
 - one next action
 
-## 5. Portfolio Strategy
+## 6. Portfolio Strategy
 
 Use only if target programs require or benefit from a portfolio. Output:
 
@@ -52,7 +93,7 @@ Use only if target programs require or benefit from a portfolio. Output:
 - missing visual/process assets
 - reference links from official showcases, Issuu, Pinterest, or user-provided sources
 
-## 6. Application Execution Tracker
+## 7. Application Execution Tracker
 
 Use when the user wants to keep applying over time. Output:
 
@@ -62,6 +103,17 @@ Use when the user wants to keep applying over time. Output:
 - risk flags
 - local/Notion-ready format
 
+## 8. Agent-Ready Application Pack
+
+Use when the user has target programs and wants help preparing or checking online application work. Output:
+
+- official application URL
+- verified applicant fields
+- required materials and file status
+- prompt/word-limit checklist
+- portal pause points
+- review summary before any sensitive or final action
+
 ## Common Next-Step Chain
 
-Orientation -> Profile -> Program Scout -> Shortlist -> Document Strategy -> Timeline -> Execution Tracker -> Portfolio Strategy if needed -> Application Pack.
+Orientation -> Profile -> Evidence Map -> Program Scout -> Shortlist -> Document Strategy -> Timeline -> Execution Tracker -> Portfolio Strategy if needed -> Application Pack -> Agent-Ready Pack.

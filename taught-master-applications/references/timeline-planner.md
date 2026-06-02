@@ -17,6 +17,7 @@ Use this when turning taught master's applications into an execution plan.
 - Separate official submission deadlines from internal draft deadlines.
 - Put portfolio and language tests on the critical path when relevant.
 - Do not overload the first week; choose the smallest useful next action.
+- If deadline is unclear, mark as `待官网确认` and schedule a verification task with a concrete date.
 
 ## Default Milestones
 
@@ -45,7 +46,7 @@ Use this when turning taught master's applications into an execution plan.
 ## Application Timeline - [Date]
 
 ### Critical Deadlines
-| Program | Deadline | Internal deadline | Materials |
+| Program | Deadline | Internal deadline | Materials | Evidence Status | Checked At |
 |---|---|---|---|
 
 ### This Week
@@ -61,6 +62,7 @@ Use this when turning taught master's applications into an execution plan.
 - [ ] Missing official requirement:
 - [ ] Missing user material:
 - [ ] Decision needed:
+- [ ] Requirement to verify by date:
 ```
 
 ## Application Tracker Fields

@@ -1,4 +1,4 @@
 interface:
-  display_name: "Taught Master Applications"
-  short_description: "Plan taught master applications end to end"
-  default_prompt: "Help me find and plan taught master applications, including documents and timeline"
+  display_name: "Study Abroad Applications"
+  short_description: "Plan bilingual study abroad applications end to end"
+  default_prompt: "Help me plan a study abroad application in Chinese or English, including school selection, documents, timeline, and next actions"

@@ -6,6 +6,8 @@ Use this when the user says something broad like "帮我规划授课硕申请", 
 
 Do not start with a long questionnaire. Produce a useful first answer from whatever is already known, then ask for only the next missing decision.
 
+If assumptions are used, label them clearly and keep them editable by the user.
+
 ## Three Entry Modes
 
 | User says | Do first | Ask next |
@@ -34,7 +36,15 @@ Do not start with a long questionnaire. Produce a useful first answer from whate
 
 ## 我只需要你先确认一个问题
 [one question]
+
+如果你不想来回问答，我也可以直接给你一份本地资料表（Markdown）让你一次性填完。
 ```
+
+## Assumption Labels
+
+- `已知`: user already confirmed.
+- `假设`: working assumption for now.
+- `待确认`: missing key fact that can change strategy.
 
 ## Avoid
 

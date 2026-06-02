@@ -1,49 +1,84 @@
 ---
 name: taught-master-applications
 description: >
-  Use this skill when the user wants to find, compare, plan, or prepare applications for taught master's programs, including MSc, MA, MDes, MFA, and professional master's degrees. It covers program discovery, fit analysis, tuition and ROI, deadlines, document guidance, timeline planning, application tracking, and portfolio strategy when a program requires or benefits from one.
+  Use this bilingual Chinese/English skill when the user wants to find, compare, plan, or prepare study abroad applications, especially taught master's programs such as MSc, MA, MDes, MFA, MEd, MPP, and professional master's degrees. It covers degree-route triage, program discovery, fit analysis, tuition and ROI, deadlines, SOP/PS/CV guidance, timeline planning, application tracking, offer comparison, and portfolio or writing-sample strategy when relevant.
 ---
 
-# Taught Master Applications
+# Study Abroad Applications
 
 ## Purpose
 
-Help the user apply to taught master's programs from first uncertainty to submitted applications. This is not a PhD supervisor-matching flow: prioritize programs, curriculum, admissions requirements, cost, career fit, timeline, application materials, and portfolio strategy only when relevant.
+Help the user apply to study abroad programs from first uncertainty to submitted applications. The strongest current route is taught master's applications; undergraduate, research master's, PhD, and offer-comparison workflows are supported as lighter route-specific extensions.
+
+Default to taught master's logic for MSc, MA, MDes, MFA, MEd, MPP, and professional master's programs. Use `references/degree-routes.md` whenever the route is unclear, broader than taught master's, or includes undergraduate, research, PhD, scholarship, or offer-decision work.
+
+This skill is bilingual. Follow the user's language for planning output. Use English for final overseas application materials such as SOP, PS, motivation letter, CV bullets, and short-answer drafts when the target program expects English; keep Chinese planning notes when useful.
 
 Use this skill for requests like:
+- "规划留学申请"
+- "Help me plan my study abroad applications"
 - "找授课型硕士项目"
+- "Find taught master's programs for me"
 - "规划英国/欧洲/港新/澳洲硕士申请"
+- "我不知道该申请本科/授课硕/研究型硕士/PhD 哪条路线"
 - "帮我看这个 MSc/MA/MDes 值不值得申"
 - "我的背景适合哪些授课硕"
 - "帮我做文书主线和申请时间规划"
+- "帮我准备 personal statement / SOP / CV / 推荐信素材"
+- "Help me prepare my personal statement, SOP, CV, and recommendation packet"
 - "我的背景适合商科/社科/工科/教育/传媒/设计/交叉学科里的哪些项目"
 - "这个项目需要作品集或 writing sample，帮我规划材料"
+- "帮我比较 offer，看看去哪一个更值"
 
 ## Operating Principles
 
 - Start simple. If the user is unsure, use `references/simple-start.md` and ask only one next question.
+- Match the user's language for planning. For English application documents, write in polished English unless the user asks for Chinese notes or bilingual output.
 - For lower latency and fewer back-and-forth questions, offer the prefilled Markdown form in `references/prefilled-intake.md` early.
 - Treat Notion as optional. Use `references/export-strategy.md` so auth/API setup never blocks progress.
+- Route first when the user is not clearly asking for taught master's work. Use `references/degree-routes.md` to keep undergraduate, taught master's, research master's, PhD, and offer comparison workflows separate.
 - Treat taught master's applications as a program-fit and execution problem; portfolio fit is one possible dimension, not the default center.
+- Treat the workflow like a lightweight application operating system: profile, evidence, program pool, document plan, deadline tracker, and application pack should stay connected instead of becoming separate chat answers.
 - Prefer official program pages for requirements, deadlines, tuition, and portfolio rules. Mark uncertain facts as `待官网确认`.
 - Do not invent portfolio work. Only use projects found in user-provided files, local folders, repos, screenshots, Notion pages, or explicit user statements.
 - For portfolio programs, separate showcase projects from archive material. Build a sharp through-line first; weaker or older work can support provenance but should not dilute the main portfolio story.
 - Keep first-run setup small: ask for only the target direction and where to look for portfolio/project materials if not already obvious.
+- When dates are discussed, always use concrete dates (for example, `2026-12-15`) and avoid only saying "this month" or "next month".
+- Keep evidence boundaries explicit: distinguish `官网已核查` from `待官网确认`, and avoid mixing them in one conclusion sentence.
+- Public information can be used for scouting and planning, but must be labeled by evidence level and source type.
+
+## Public Information Scope
+
+Allowed public information sources:
+- Official university/program/admissions pages.
+- Official policy pages (international admissions, language requirements, scholarships, visa guidance entry points).
+- Official school showcase pages and student profile pages.
+- Public student portfolio websites and public case-study pages.
+- Public inspiration platforms (for expression reference only): Issuu, Behance, Pinterest, Xiaohongshu.
+
+Mandatory source boundaries:
+- Use official pages for requirements, deadlines, tuition, language policies, and submission formats.
+- Use non-official pages only for expression patterns, project presentation ideas, and risk reminders.
+- If a non-official page states a requirement, mark it `待官网确认` until matched with an official page.
 
 ## Quick Start
 
 1. If the request is broad, read `references/simple-start.md` first and give a low-friction first plan.
 2. If the user wants fewer questions or a reusable setup, use `references/prefilled-intake.md` and generate the Markdown intake form.
 3. Clarify the task type using `references/workflow-map.md`:
+   - **Degree-route triage**: choose undergraduate, taught master's, research master's, PhD, or offer comparison using `references/degree-routes.md`.
    - **Profile intake**: build or update the user's taught-master application profile.
+   - **Evidence map**: turn coursework, internships, projects, writing, research, and portfolio pieces into application proof.
    - **Program scout**: find taught master's programs.
    - **Fit analysis**: compare one or more programs against the user's background, goals, budget, and timeline.
    - **Document guidance**: plan SOP, personal statement, motivation letter, CV, short answers, and study plan.
+   - **CV generation**: create, anonymize, or tailor a study-abroad CV using `references/cv-generation-workflow.md`.
    - **Timeline planning**: turn deadlines into weekly tasks and material milestones.
    - **Portfolio scout**: inventory projects and identify case studies when relevant.
    - **Reference scout**: find official showcases, student work, Issuu, Pinterest, Xiaohongshu, or other examples.
    - **Execution tracker**: maintain local or Notion-ready application status and next actions.
    - **Application pack**: produce program-specific material strategy and checklist.
+   - **Agent-ready pack**: prepare portal/checklist fields for later guided application work.
 4. Gather minimal context:
    - Target field: business, social sciences, engineering, education, media, design, data, public policy, interdisciplinary, or open.
    - Target regions: UK, EU, US, Canada, Australia, Singapore, Hong Kong, or open.
@@ -53,6 +88,13 @@ Use this skill for requests like:
 6. Search or inspect sources depending on the task.
 7. Score fit using `references/rubric.md`.
 8. Output using `references/output-schema.md` when creating an inbox, table, or report.
+
+### First-Reply Contract
+
+On broad requests, the first assistant reply should:
+- Give a usable draft plan immediately with clear assumptions.
+- Ask only one next question.
+- Offer the local intake template option from `assets/templates/授课硕申请资料表.md` to reduce back-and-forth.
 
 ## Profile Intake Workflow
 
@@ -65,6 +107,18 @@ Use `references/prefilled-intake.md` when the user wants to avoid slow option-by
 ## Workflow Map
 
 Use `references/workflow-map.md` to choose the right module. Do not expose the full workflow unless the user asks; use it internally to decide the next best action.
+
+## Degree Route Workflow
+
+Use `references/degree-routes.md` when the request is broader than taught master's, when the user is unsure which application route fits, or when the user mentions undergraduate, research master's, PhD, scholarships, PI/supervisor fit, UCAS/Common App, or offer comparison. Keep the route explicit in outputs.
+
+## Language Workflow
+
+Use `references/language-policy.md` when the user asks for bilingual output, when writing formal English application documents, or when converting Chinese planning notes into English application wording.
+
+## Evidence Map Workflow
+
+Use `references/evidence-map.md` when the user is unsure what they can apply for, has many scattered experiences, or needs a stronger narrative before school selection. Convert raw experiences into ability nodes, proof artifacts, target directions, keywords, gaps, and document/portfolio usage.
 
 ## Program Scout Workflow
 
@@ -119,6 +173,10 @@ Use `references/reference-scout.md` when the user asks for official examples, st
 
 Use `references/execution-tracker.md` when the user wants ongoing management, Notion/local inbox output, weekly task lists, or application status tracking. If Notion is unavailable, write a local Markdown tracker and keep moving.
 
+## Agent-Ready Application Workflow
+
+Use `references/agent-ready-pack.md` when the user has target programs and wants help preparing, checking, or later guiding application portal work. Keep preparation separate from final submission, payment, legal declarations, sensitive uploads, or recommendation sending, which require explicit user approval.
+
 ## Export Workflow
 
 Use `references/export-strategy.md` whenever writing to Notion, local files, CSV, HTML, spreadsheet trackers, or clipboard-ready outputs. Default to local Markdown plus CSV when Notion authentication is missing.
@@ -126,6 +184,8 @@ Use `references/export-strategy.md` whenever writing to Notion, local files, CSV
 ## Document Guidance Workflow
 
 Use `references/document-guidance.md` when the user asks for SOP, PS, motivation letter, CV positioning, short answers, study plan, or application narrative. Keep factual claims grounded in existing materials; enrich framing and detail without inventing experience.
+
+For CV creation, anonymization, or program-specific CV tailoring, use `references/cv-generation-workflow.md`. For a privacy-safe, generic STEM-oriented CV starting point, use `assets/templates/stem-cv-template-fully-generic.docx`.
 
 ## Timeline Planning Workflow
 
@@ -149,6 +209,7 @@ For expensive taught master's programs, explicitly discuss ROI as a practical co
 - **Document plan**: SOP/PS angle, CV emphasis, references, short-answer themes, and evidence map.
 - **Timeline plan**: deadline calendar, weekly tasks, blockers, and first next action.
 - **Application pack**: program-specific strategy, portfolio case selection if relevant, document angle, CV emphasis, and material checklist.
+- **Agent-ready pack**: portal URL, verified fields, material checklist, open questions, and pause points for user approval.
 
 When writing to Notion, fetch the database/page schema first. If schema updates fail, preserve content in a well-structured page body instead of forcing database changes.
 
@@ -157,4 +218,4 @@ When writing to Notion, fetch the database/page schema first. If schema updates 
 - Do not guarantee admission or predict exact admit probability.
 - Do not treat ranking alone as fit.
 - Do not hide uncertainty in tuition, visa, OPT/PSW/work rights, or deadline facts; verify or mark `待官网确认`.
-- Do not mix research-degree logic such as PI cold email or funded-only filtering unless the program explicitly requires research supervision.
+- Do not mix research-degree logic such as PI cold email or funded-only filtering into taught master's work unless the program explicitly requires research supervision.

@@ -1,0 +1,62 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">证据驱动的申请包</title>
+  <desc id="desc">Notion 风格的证据到申请包流程图。</desc>
+  <rect width="1280" height="720" fill="#F7F6F3"/>
+  <g font-family="Inter, PingFang SC, Microsoft YaHei, Arial, sans-serif">
+    <text x="72" y="84" fill="#37352F" font-size="48" font-weight="900">先有证据，再做判断</text>
+    <text x="72" y="126" fill="#787774" font-size="21">每个推荐都能追溯到真实材料、官网要求，或一个明确待办。</text>
+
+    <g transform="translate(72 178)">
+      <rect width="340" height="440" rx="26" fill="#FFFFFF" stroke="#E9E5DC"/>
+      <rect x="28" y="28" width="142" height="34" rx="17" fill="#FFF4E8"/>
+      <text x="50" y="51" fill="#A35A00" font-size="15" font-weight="850">Evidence</text>
+      <text x="28" y="108" fill="#37352F" font-size="30" font-weight="900">证据地图</text>
+      <text x="28" y="142" fill="#787774" font-size="17">不包装空话，只整理可证明事实。</text>
+      <g font-size="17" font-weight="760" fill="#37352F">
+        <text x="30" y="208">课程 / 成绩 / 学术基础</text>
+        <text x="30" y="254">实习 / 研究 / 项目经历</text>
+        <text x="30" y="300">论文 / 报告 / 写作样本</text>
+        <text x="30" y="346">CV / SOP / 推荐信素材</text>
+        <text x="30" y="392">缺口：还需要补什么</text>
+      </g>
+    </g>
+
+    <path d="M448 398H544" stroke="#D9D6CF" stroke-width="4"/>
+    <path d="M544 398L524 386V410L544 398Z" fill="#D9D6CF"/>
+
+    <g transform="translate(580 178)">
+      <rect width="286" height="440" rx="26" fill="#FFFFFF" stroke="#E9E5DC"/>
+      <rect x="28" y="28" width="116" height="34" rx="17" fill="#EDF7ED"/>
+      <text x="50" y="51" fill="#2F7D32" font-size="15" font-weight="850">Fit</text>
+      <text x="28" y="108" fill="#37352F" font-size="30" font-weight="900">项目匹配</text>
+      <text x="28" y="142" fill="#787774" font-size="17">官网要求和自身证据对齐。</text>
+      <g font-size="18" font-weight="850">
+        <rect x="28" y="196" width="230" height="58" rx="14" fill="#EDF7ED"/>
+        <text x="52" y="232" fill="#2F7D32">A：现在准备</text>
+        <rect x="28" y="280" width="230" height="58" rx="14" fill="#FFF4E8"/>
+        <text x="52" y="316" fill="#A35A00">B：继续核查</text>
+        <rect x="28" y="364" width="230" height="58" rx="14" fill="#FDEBEC"/>
+        <text x="52" y="400" fill="#B23B47">C：暂缓 / 排除</text>
+      </g>
+    </g>
+
+    <path d="M902 398H998" stroke="#D9D6CF" stroke-width="4"/>
+    <path d="M998 398L978 386V410L998 398Z" fill="#D9D6CF"/>
+
+    <g transform="translate(1034 178)">
+      <rect width="174" height="440" rx="26" fill="#37352F"/>
+      <text x="28" y="62" fill="#FFFFFF" font-size="30" font-weight="900">Pack</text>
+      <line x1="28" y1="88" x2="144" y2="88" stroke="#FFFFFF" stroke-opacity="0.26"/>
+      <g font-size="16" font-weight="760" fill="#FFFFFF">
+        <text x="28" y="146">官网链接</text>
+        <text x="28" y="192">Deadline</text>
+        <text x="28" y="238">SOP / PS</text>
+        <text x="28" y="284">CV 预览</text>
+        <text x="28" y="330">网申字段</text>
+        <text x="28" y="376">人工确认点</text>
+      </g>
+    </g>
+
+    <text x="72" y="674" fill="#37352F" font-size="22" font-weight="850">好的申请建议必须可审计：已知、假设、未知永远分开。</text>
+  </g>
+</svg>
