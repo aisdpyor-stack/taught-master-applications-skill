@@ -1,60 +1,78 @@
-# 30s Demo Storyboard
+# 30s README Demo Storyboard
 
-Positioning: a local-first application operating system for taught master's applications.
+Primary asset: `assets/readme/demo.gif`
 
-Tone: Notion-like, calm, product walkthrough, no personal data, no specific applicant background.
+Backup asset: `assets/readme/demo.mp4`
+
+Positioning: an Agent Skill that turns scattered study-abroad materials into a local application workspace.
+
+Design direction:
+
+- Notion reference: white background, soft gray cards, database-style colored tags.
+- Public wording: use Agent Skill, not a tool-specific identity.
+- Motion: continuous workspace generation, not slide-by-slide PPT transitions.
+- Content safety: no personal information, no specific school, no specific applicant history.
 
 ## Timeline
 
-### 0-4s: Input
+### 0-4s: User Input
 
-Show a short user request:
+Show a command bar receiving:
 
-> Plan my 2027 taught master's applications.
+```text
+帮我规划 2027 Fall 留学申请
+```
 
-The point is to make the entry feel lightweight.
+The workspace starts empty, then begins filling.
 
 ### 4-9s: Route Triage
 
-Show the skill choosing the right route:
+Show route cards appearing in one board:
 
 - Taught Master's
-- profile intake
-- evidence map
-- program pool
+- Research Master
+- PhD
+
+Taught Master's becomes the active route while the other two remain visible as alternatives.
 
 ### 9-15s: Evidence Map
 
-Show scattered materials becoming structured evidence:
+Show materials being sorted into evidence:
 
-- coursework
-- project
-- research
-- work sample
-- language
+- Courses
+- Projects
+- Internships
+- CV Materials
 
-### 15-21s: CV Builder
+The board should feel like the Agent Skill is organizing scattered material into a database, not copying a resume.
 
-Show keep / compress / omit:
+### 15-21s: CV Preview
 
-- keep: technical fit
-- compress: repeated details
-- omit: private or irrelevant facts
+Show a CV preview panel with three decision tags:
+
+- Keep
+- Compress
+- Omit
+
+Message: the workflow selects and reframes evidence instead of pasting the original CV.
 
 ### 21-27s: Application Pack
 
-Show outputs:
+Show an application pack being assembled:
 
-- CV
-- SOP angle
-- shortlist
-- timeline
-- tracker
+- Deadline
+- Materials
+- SOP / CV
+- Human confirmation
 
-### 27-30s: Call to Action
+Use a checklist/database feel.
 
-Final message:
+### 27-30s: Slogan
 
-> Study abroad applications, organized locally.
+Final line:
 
-Avoid making the public story tool-specific. Keep it framed as an AI Agent workflow and a local-first application OS.
+```text
+From scattered materials to an application workspace.
+```
+
+Keep the GitHub star CTA subtle or omit it from the GIF if it makes the visual feel too salesy.

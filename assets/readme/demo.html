@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study Abroad Applications Skill Demo</title>
+  <style>
+    :root {
+      --bg: #f7f6f3;
+      --paper: #ffffff;
+      --ink: #111111;
+      --muted: #6b6a65;
+      --line: #e9e5dc;
+      --soft: #f1f1ef;
+      --blue: #2d6cdf;
+      --blue-soft: #edf3ff;
+      --green: #2f8f5b;
+      --green-soft: #eaf5ee;
+      --amber: #9a6a16;
+      --amber-soft: #fff4dc;
+      --red: #9b3c3c;
+      --red-soft: #f5eded;
+      --purple: #6f55c9;
+      --purple-soft: #f1edff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    .stage {
+      width: 960px;
+      height: 540px;
+      position: relative;
+      overflow: hidden;
+      background: var(--bg);
+    }
+
+    .workspace {
+      position: absolute;
+      inset: 28px 34px 34px;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background: var(--paper);
+      overflow: hidden;
+    }
+
+    .top {
+      position: absolute;
+      left: 30px;
+      top: 26px;
+      right: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      height: 28px;
+      padding: 0 13px;
+      border-radius: 999px;
+      background: var(--blue-soft);
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 750;
+      letter-spacing: .04em;
+    }
+
+    .local {
+      height: 28px;
+      padding: 0 13px;
+      border-radius: 999px;
+      background: var(--soft);
+      color: var(--muted);
+      display: inline-flex;
+      align-items: center;
+      font-size: 12px;
+      font-weight: 650;
+    }
+
+    .title {
+      position: absolute;
+      left: 30px;
+      top: 82px;
+      font-size: 30px;
+      font-weight: 760;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      position: absolute;
+      left: 30px;
+      top: 124px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .command {
+      position: absolute;
+      left: 80px;
+      top: 202px;
+      width: 520px;
+      height: 56px;
+      border-radius: 16px;
+      background: var(--soft);
+      border: 1px solid #e4e1d9;
+      display: flex;
+      align-items: center;
+      padding: 0 18px;
+      font-size: 20px;
+      transform-origin: left center;
+      animation: commandFlow 30s linear infinite;
+    }
+
+    .cursor {
+      width: 2px;
+      height: 24px;
+      margin-left: 8px;
+      background: var(--blue);
+      animation: blink .8s steps(1) infinite;
+    }
+
+    .board {
+      position: absolute;
+      left: 66px;
+      top: 176px;
+      right: 66px;
+      bottom: 92px;
+    }
+
+    .node,
+    .panel,
+    .tag,
+    .check {
+      position: absolute;
+      border-radius: 14px;
+      border: 1px solid #e4e1d9;
+      background: var(--soft);
+      color: var(--ink);
+      box-shadow: 0 10px 24px rgba(17, 17, 17, .04);
+    }
+
+    .node {
+      height: 56px;
+      display: grid;
+      place-items: center;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .active {
+      border-color: #c8d8ff;
+      background: var(--blue-soft);
+      color: var(--blue);
+    }
+
+    .route-a { left: 16px; top: 36px; width: 174px; animation: routeA 30s linear infinite; }
+    .route-b { left: 218px; top: 36px; width: 174px; animation: routeB 30s linear infinite; }
+    .route-c { left: 420px; top: 36px; width: 174px; animation: routeC 30s linear infinite; }
+
+    .materials {
+      position: absolute;
+      left: 12px;
+      top: 16px;
+      width: 330px;
+      height: 214px;
+      animation: evidenceIn 30s linear infinite;
+    }
+
+    .mat {
+      position: absolute;
+      width: 138px;
+      height: 42px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: var(--soft);
+      border: 1px solid #e4e1d9;
+      color: #44423d;
+      font-size: 14px;
+      font-weight: 650;
+    }
+
+    .m1 { left: 0; top: 18px; }
+    .m2 { left: 168px; top: 18px; }
+    .m3 { left: 0; top: 90px; }
+    .m4 { left: 168px; top: 90px; }
+
+    .evidence {
+      position: absolute;
+      left: 402px;
+      top: 28px;
+      width: 280px;
+      height: 166px;
+      background: var(--green-soft);
+      border-color: #cde8d6;
+      color: var(--green);
+      animation: evidenceIn 30s linear infinite;
+    }
+
+    .evidence h3,
+    .cv h3,
+    .pack h3 {
+      margin: 22px 22px 10px;
+      font-size: 20px;
+    }
+
+    .evidence p,
+    .cv p,
+    .pack p {
+      margin: 0 22px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    .cv {
+      left: 0;
+      top: 8px;
+      width: 720px;
+      height: 214px;
+      background: var(--paper);
+      animation: cvIn 30s linear infinite;
+    }
+
+    .cv-line {
+      position: absolute;
+      left: 22px;
+      right: 22px;
+      height: 10px;
+      border-radius: 999px;
+      background: var(--line);
+    }
+
+    .line-1 { top: 76px; width: 78%; }
+    .line-2 { top: 102px; width: 58%; }
+    .line-3 { top: 128px; width: 68%; }
+
+    .tag {
+      height: 30px;
+      padding: 0 12px;
+      display: flex;
+      align-items: center;
+      border: none;
+      font-size: 13px;
+      font-weight: 760;
+      box-shadow: none;
+    }
+
+    .keep { left: 34px; top: 162px; color: var(--green); background: var(--green-soft); }
+    .compress { left: 118px; top: 162px; color: var(--amber); background: var(--amber-soft); }
+    .omit { left: 234px; top: 162px; color: var(--red); background: var(--red-soft); }
+
+    .pack {
+      left: 0;
+      top: 8px;
+      width: 740px;
+      height: 226px;
+      background: var(--paper);
+      animation: packIn 30s linear infinite;
+    }
+
+    .check {
+      left: 310px;
+      width: 274px;
+      height: 34px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0 13px;
+      box-shadow: none;
+      font-size: 14px;
+      color: #44423d;
+    }
+
+    .check::before {
+      content: "";
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      background: var(--blue);
+    }
+
+    .c1 { top: 42px; }
+    .c2 { top: 84px; }
+    .c3 { top: 126px; }
+    .c4 { top: 168px; }
+
+    .slogan {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      animation: sloganIn 30s linear infinite;
+    }
+
+    .slogan strong {
+      display: block;
+      max-width: 760px;
+      font-size: 38px;
+      line-height: 1.15;
+      letter-spacing: 0;
+    }
+
+    .progress {
+      position: absolute;
+      left: 30px;
+      right: 30px;
+      bottom: 32px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--line);
+      overflow: hidden;
+    }
+
+    .progress::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 100%;
+      border-radius: inherit;
+      background: var(--blue);
+      transform-origin: left center;
+      animation: progress 30s linear infinite;
+    }
+
+    .step-label {
+      position: absolute;
+      left: 32px;
+      bottom: 50px;
+      font-size: 13px;
+      color: var(--muted);
+      animation: label 30s linear infinite;
+    }
+
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+
+    @keyframes progress {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+
+    @keyframes commandFlow {
+      0%, 13% { opacity: 1; transform: translate(0, 0) scale(1); }
+      16%, 100% { opacity: 0; transform: translate(20px, -8px) scale(.98); }
+    }
+
+    @keyframes routeA {
+      0%, 12% { opacity: 0; transform: translateY(18px); }
+      16%, 29% { opacity: 1; transform: translateY(0); }
+      32%, 100% { opacity: 0; transform: translate(80px, 8px); }
+    }
+
+    @keyframes routeB {
+      0%, 13% { opacity: 0; transform: translateY(18px); }
+      17%, 29% { opacity: 1; transform: translateY(0); }
+      32%, 100% { opacity: 0; transform: translate(40px, 8px); }
+    }
+
+    @keyframes routeC {
+      0%, 14% { opacity: 0; transform: translateY(18px); }
+      18%, 29% { opacity: 1; transform: translateY(0); }
+      32%, 100% { opacity: 0; transform: translate(0, 8px); }
+    }
+
+    @keyframes evidenceIn {
+      0%, 28% { opacity: 0; transform: translateY(18px); }
+      33%, 49% { opacity: 1; transform: translateY(0); }
+      52%, 100% { opacity: 0; transform: translateY(-10px); }
+    }
+
+    @keyframes cvIn {
+      0%, 49% { opacity: 0; transform: translateY(18px); }
+      54%, 69% { opacity: 1; transform: translateY(0); }
+      72%, 100% { opacity: 0; transform: translateY(-10px); }
+    }
+
+    @keyframes packIn {
+      0%, 68% { opacity: 0; transform: translateY(18px); }
+      73%, 89% { opacity: 1; transform: translateY(0); }
+      91%, 100% { opacity: 0; transform: translateY(-10px); }
+    }
+
+    @keyframes sloganIn {
+      0%, 88% { opacity: 0; transform: translateY(18px); }
+      92%, 100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes label {
+      0%, 13% { opacity: 1; }
+      14%, 100% { opacity: .72; }
+    }
+  </style>
+</head>
+<body>
+  <main class="stage" aria-label="30 second demo">
+    <section class="workspace">
+      <div class="top">
+        <div class="brand">
+          <span class="pill">AGENT SKILL</span>
+          <span class="local">Local-first</span>
+        </div>
+      </div>
+
+      <div class="title">Study abroad application workspace</div>
+      <div class="subtitle">Route triage, evidence map, CV preview, and application pack in one flow.</div>
+
+      <div class="command">
+        <span>帮我规划 2027 Fall 留学申请</span>
+        <span class="cursor"></span>
+      </div>
+
+      <div class="board">
+        <div class="node active route-a">Taught Master's</div>
+        <div class="node route-b">Research Master</div>
+        <div class="node route-c">PhD</div>
+
+        <div class="materials">
+          <div class="mat m1">Courses</div>
+          <div class="mat m2">Projects</div>
+          <div class="mat m3">Internships</div>
+          <div class="mat m4">CV Materials</div>
+        </div>
+
+        <div class="panel evidence">
+          <h3>Evidence Map</h3>
+          <p>Materials become application evidence with gaps and risks marked.</p>
+        </div>
+
+        <div class="panel cv">
+          <h3>CV Preview</h3>
+          <p>Not a pasted resume. Evidence is selected, compressed, or removed.</p>
+          <div class="cv-line line-1"></div>
+          <div class="cv-line line-2"></div>
+          <div class="cv-line line-3"></div>
+          <div class="tag keep">Keep</div>
+          <div class="tag compress">Compress</div>
+          <div class="tag omit">Omit</div>
+        </div>
+
+        <div class="panel pack">
+          <h3>Application Pack</h3>
+          <p>One project-ready workspace for the next human review.</p>
+          <div class="check c1">Deadline</div>
+          <div class="check c2">Materials checklist</div>
+          <div class="check c3">SOP / CV direction</div>
+          <div class="check c4">Human confirmation points</div>
+        </div>
+
+        <div class="slogan">
+          <strong>From scattered materials to an application workspace.</strong>
+        </div>
+      </div>
+
+      <div class="step-label">30s README demo</div>
+      <div class="progress"></div>
+    </section>
+  </main>
+</body>
+</html>
