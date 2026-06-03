@@ -39,6 +39,7 @@ Use this skill for requests like:
 - Route first when the user is not clearly asking for taught master's work. Use `references/degree-routes.md` to keep undergraduate, taught master's, research master's, PhD, and offer comparison workflows separate.
 - Treat taught master's applications as a program-fit and execution problem; portfolio fit is one possible dimension, not the default center.
 - Treat the workflow like a lightweight application operating system: profile, evidence, program pool, document plan, deadline tracker, and application pack should stay connected instead of becoming separate chat answers.
+- Use `references/system-architecture.md` when the user wants a durable workflow, local workspace, repeated review loop, or "application operating system" style help.
 - Prefer official program pages for requirements, deadlines, tuition, and portfolio rules. Mark uncertain facts as `待官网确认`.
 - Do not invent portfolio work. Only use projects found in user-provided files, local folders, repos, screenshots, Notion pages, or explicit user statements.
 - For portfolio programs, separate showcase projects from archive material. Build a sharp through-line first; weaker or older work can support provenance but should not dilute the main portfolio story.
@@ -66,6 +67,7 @@ Mandatory source boundaries:
 1. If the request is broad, read `references/simple-start.md` first and give a low-friction first plan.
 2. If the user wants fewer questions or a reusable setup, use `references/prefilled-intake.md` and generate the Markdown intake form.
 3. Clarify the task type using `references/workflow-map.md`:
+   - **Application OS setup**: create or update a durable application workspace using `references/system-architecture.md`.
    - **Degree-route triage**: choose undergraduate, taught master's, research master's, PhD, or offer comparison using `references/degree-routes.md`.
    - **Profile intake**: build or update the user's taught-master application profile.
    - **Evidence map**: turn coursework, internships, projects, writing, research, and portfolio pieces into application proof.
@@ -107,6 +109,10 @@ Use `references/prefilled-intake.md` when the user wants to avoid slow option-by
 ## Workflow Map
 
 Use `references/workflow-map.md` to choose the right module. Do not expose the full workflow unless the user asks; use it internally to decide the next best action.
+
+## Application OS Workflow
+
+Use `references/system-architecture.md` when the user wants the system to remember progress across sessions, maintain a local application workspace, run weekly reviews, or connect intake, evidence, program selection, documents, deadlines, and portal preparation into one operating system. Keep the workspace compact and refresh downstream objects when upstream facts change.
 
 ## Degree Route Workflow
 

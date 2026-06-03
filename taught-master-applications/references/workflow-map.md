@@ -15,6 +15,18 @@ Keep outputs connected across these layers:
 | Timeline | Deadline tracker | Official deadlines, internal dates, weekly tasks, and verification tasks |
 | Application pack | Program-specific pack | Materials, portal notes, file status, open questions, and next actions |
 
+For durable or repeated work, read `system-architecture.md` and treat these layers as one local application workspace.
+
+## 0. Application OS Setup
+
+Use when the user wants a "system", "workspace", "长期管理", "申请操作系统", weekly review, or a persistent local folder. Read `system-architecture.md` and output:
+
+- current application state
+- suggested compact workspace file set
+- what to create/update now
+- first review loop
+- one next action
+
 ## 0. Degree Route Triage
 
 Use when the user says "study abroad", "留学申请", "本科申请", "PhD", "research master", "offer 比较", or is unsure which route to choose. Read `degree-routes.md` and output:

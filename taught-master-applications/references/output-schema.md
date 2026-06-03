@@ -169,6 +169,28 @@ Use these structures for reports, Notion pages, CSV exports, or local Markdown i
 | Programs It Supports | Program categories or specific programs this evidence can support |
 | Gap | Missing proof, artifact, metric, reflection, or verification |
 
+## Application OS Workspace
+
+```markdown
+# Application Workspace - YYYY-MM-DD
+
+## Current State
+| Layer | Object | Status | Last Updated | Next Refresh |
+|---|---|---|---|---|
+| Profile | applicant-profile.md | Missing / Draft / Current | YYYY-MM-DD | ... |
+| Evidence | evidence-map.md | Missing / Draft / Current | YYYY-MM-DD | ... |
+| Program Pool | program-pool.md | Missing / Draft / Current | YYYY-MM-DD | ... |
+| Documents | document-plan.md | Missing / Draft / Current | YYYY-MM-DD | ... |
+| Tracker | tracker.md | Missing / Draft / Current | YYYY-MM-DD | ... |
+
+## Change Log
+| Change | Upstream Layer | Downstream Refresh Needed |
+|---|---|---|
+
+## Next Action
+- ...
+```
+
 ## Agent-Ready Pack Fields
 
 | Field | Meaning |

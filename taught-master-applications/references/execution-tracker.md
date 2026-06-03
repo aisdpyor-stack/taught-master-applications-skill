@@ -24,6 +24,13 @@ Use this when the user wants ongoing application management, Notion/local inbox 
 ```markdown
 ## Weekly Application Review - YYYY-MM-DD
 
+### State Changes
+- Profile:
+- Evidence:
+- Program pool:
+- Documents:
+- Tracker:
+
 ### Progress
 - Done:
 - Updated:
@@ -48,3 +55,4 @@ Use this when the user wants ongoing application management, Notion/local inbox 
 - If Notion auth or schema fails, write a local Markdown report and tell the user the path.
 - Keep local outputs under a clear folder such as `.master-scout/results/` unless the user chooses another workspace.
 - Do not create duplicate trackers without checking for existing files/pages.
+- For a durable application operating system, prefer the compact workspace described in `system-architecture.md`: applicant profile, evidence map, program pool, document plan, tracker, and application packs.

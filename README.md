@@ -90,6 +90,8 @@ Skill ❯ 切换到 Offer Comparison
 Route -> Profile -> Evidence map -> Program pool -> Documents -> Timeline -> Tracker -> Application pack
 ```
 
+它现在按一个轻量 Application OS 来设计：申请画像、证据地图、项目池、文书计划、时间线和 application pack 会互相联动。上游信息变化时，skill 会提醒哪些下游材料需要刷新，而不是让每次对话变成孤立答案。
+
 ![申请工作流地图](assets/readme/workflow-map.svg)
 
 ## 核心能力
@@ -326,6 +328,7 @@ taught-master-applications/
 │       └── cv-preview-stem.md
 └── references/
     ├── workflow-map.md
+    ├── system-architecture.md
     ├── degree-routes.md
     ├── language-policy.md
     ├── cv-generation-workflow.md
@@ -339,6 +342,10 @@ taught-master-applications/
     └── agent-ready-pack.md
 assets/
 └── readme/
+    ├── demo.gif
+    ├── demo.mp4
+    ├── demo.html
+    ├── demo-storyboard.md
     ├── hero.svg
     ├── workflow-map.svg
     ├── intake-to-output.svg
