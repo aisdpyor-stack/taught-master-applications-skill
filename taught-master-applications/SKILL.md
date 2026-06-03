@@ -75,6 +75,7 @@ Mandatory source boundaries:
    - **Fit analysis**: compare one or more programs against the user's background, goals, budget, and timeline.
    - **Document guidance**: plan SOP, personal statement, motivation letter, CV, short answers, and study plan.
    - **CV generation**: create, anonymize, or tailor a study-abroad CV using `references/cv-generation-workflow.md`.
+   - **Recommendation letter**: create referee support packs or template-based drafts using `references/recommendation-letter-workflow.md`.
    - **Timeline planning**: turn deadlines into weekly tasks and material milestones.
    - **Portfolio scout**: inventory projects and identify case studies when relevant.
    - **Reference scout**: find official showcases, student work, Issuu, Pinterest, Xiaohongshu, or other examples.
@@ -192,6 +193,8 @@ Use `references/export-strategy.md` whenever writing to Notion, local files, CSV
 Use `references/document-guidance.md` when the user asks for SOP, PS, motivation letter, CV positioning, short answers, study plan, or application narrative. Keep factual claims grounded in existing materials; enrich framing and detail without inventing experience.
 
 For CV creation, anonymization, or program-specific CV tailoring, use `references/cv-generation-workflow.md`. For a privacy-safe, generic STEM-oriented CV starting point, use `assets/templates/cv-template-stem.docx`.
+
+For recommendation-letter format, academic reference letters, or recommender support packs, use `references/recommendation-letter-workflow.md`. Default reusable template: `assets/templates/academic-recommendation-letter-template.docx`. Treat recommendation letters as referee-confirmed materials: prepare structure and evidence support, but do not invent or impersonate the recommender.
 
 ## Timeline Planning Workflow
 

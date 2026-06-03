@@ -85,6 +85,14 @@ For CV creation, anonymization, or program-specific tailoring, use `cv-generatio
 - draft or DOCX deliverable
 - residual privacy / evidence risks
 
+For recommendation-letter format or recommender support packs, use `recommendation-letter-workflow.md` before drafting. Output:
+
+- referee relationship context
+- evidence-to-theme map
+- support pack
+- optional template-based draft
+- remaining placeholders and recommender confirmation points
+
 ## 5. Timeline Planner
 
 Use when deadlines or application workload matter. Output:

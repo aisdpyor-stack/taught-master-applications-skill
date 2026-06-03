@@ -325,13 +325,15 @@ taught-master-applications/
 │   └── templates/
 │       ├── 授课硕申请资料表.md
 │       ├── cv-template-stem.docx
-│       └── cv-preview-stem.md
+│       ├── cv-preview-stem.md
+│       └── academic-recommendation-letter-template.docx
 └── references/
     ├── workflow-map.md
     ├── system-architecture.md
     ├── degree-routes.md
     ├── language-policy.md
     ├── cv-generation-workflow.md
+    ├── recommendation-letter-workflow.md
     ├── profile-intake.md
     ├── evidence-map.md
     ├── output-schema.md

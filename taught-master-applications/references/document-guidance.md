@@ -27,6 +27,14 @@ Default reusable template: `assets/templates/cv-template-stem.docx`.
 
 Use this template when the user needs a privacy-safe taught-master application CV starting point. It is deliberately generic and STEM-oriented. It should not expose the user's original identity, design background, specific projects, competitions, school names, company names, tools, numeric scale, or recognizable achievements. When adapting it, fill only with user-approved facts and program-relevant evidence.
 
+## Recommendation Letter Workflow
+
+For academic recommendation-letter format, referee support packs, or recommendation strategy, use `recommendation-letter-workflow.md`.
+
+Default reusable template: `assets/templates/academic-recommendation-letter-template.docx`.
+
+Use this template when the user needs a clean academic recommendation-letter format with placeholders. Recommendation letters should be grounded in what the recommender can actually verify. Prepare support material and optional drafts, but do not invent recommender comments, identity, contact details, courses, or relationship context.
+
 ## Narrative Spine
 
 For taught master's applications, default to this structure unless a school prompt says otherwise:
