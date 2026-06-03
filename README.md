@@ -5,7 +5,7 @@
 ![GitHub stars](https://img.shields.io/github/stars/sznnnnn/taught-master-applications-skill?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)
 ![Skill](https://img.shields.io/badge/Skill-Agent-111111?style=flat-square)
-![Codex](https://img.shields.io/badge/Codex-Supported-222222?style=flat-square)
+![Agent](https://img.shields.io/badge/Agent-Supported-222222?style=flat-square)
 ![Local First](https://img.shields.io/badge/Local--first-Application%20OS-2D6CDF?style=flat-square)
 ![Bilingual](https://img.shields.io/badge/Bilingual-中文%20%2B%20English-2F8F5B?style=flat-square)
 
@@ -159,7 +159,9 @@ Skill 会先给两个入口：
 帮我安装这个 skill：https://github.com/sznnnnn/taught-master-applications-skill
 ```
 
-### 方式二：手动安装到 Codex
+### 方式二：手动安装到本地 skills 目录
+
+下面以 `~/.codex/skills` 为示例路径；如果你的 Agent 使用其他 skills 目录，把目标路径替换掉即可。
 
 ```bash
 mkdir -p ~/.codex/skills
@@ -175,7 +177,7 @@ rm -rf ~/.codex/skills/taught-master-applications
 cp -R taught-master-applications ~/.codex/skills/
 ```
 
-重启 Codex 后即可使用。
+重启你的 AI Agent / CLI 工具后即可使用。
 
 ## 推荐用法
 
@@ -318,8 +320,8 @@ taught-master-applications/
 ├── assets/
 │   └── templates/
 │       ├── 授课硕申请资料表.md
-│       ├── stem-cv-template-fully-generic.docx
-│       └── stem-cv-preview-sample.md
+│       ├── cv-template-stem.docx
+│       └── cv-preview-stem.md
 └── references/
     ├── workflow-map.md
     ├── degree-routes.md
@@ -356,8 +358,6 @@ examples/
 4. **建议可追溯**：每个建议都要追到用户证据、官网信息或待核查任务
 5. **本地优先**：用户资料默认留在本机，Notion 只是可选导出
 6. **不制造焦虑**：不承诺录取，不用中介式话术
-
-![Tracker preview](assets/notion/tracker-preview.svg)
 
 ## Roadmap
 

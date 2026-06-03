@@ -4,11 +4,11 @@ Use this when the user asks to create, rewrite, anonymize, tailor, or review a C
 
 ## Default Asset
 
-Use `assets/templates/stem-cv-template-fully-generic.docx` as the default starting point when the user wants a privacy-safe or neutral STEM-oriented CV.
+Use `assets/templates/cv-template-stem.docx` as the default starting point when the user wants a privacy-safe or neutral STEM-oriented CV.
 
 The template is intentionally generic. It must not expose the user's personal identity, original discipline, design background, specific projects, competitions, school names, company names, tools, numeric scale, or recognizable achievements unless the user explicitly asks to add approved facts.
 
-For a quick preview before producing DOCX, use `assets/templates/stem-cv-preview-sample.md`. This Markdown preview shows the recommended section order and the level of detail expected for a concise STEM master's CV.
+For a quick preview before producing DOCX, use `assets/templates/cv-preview-stem.md`. This Markdown preview shows the recommended section order and the level of detail expected for a concise STEM master's CV.
 
 ## When to Use
 
@@ -163,7 +163,7 @@ Preview should include:
 - gaps that require user confirmation
 - privacy risk notes if anonymization is requested
 
-Use `assets/templates/stem-cv-preview-sample.md` as the preview shape, then adapt the content to the user's target.
+Use `assets/templates/cv-preview-stem.md` as the preview shape, then adapt the content to the user's target.
 
 ### 6. Tailor to Program
 
@@ -187,8 +187,8 @@ Preferred outputs:
 - Both when preparing an application pack.
 
 When producing DOCX:
-- Start from `assets/templates/stem-cv-template-fully-generic.docx` if the user wants neutral STEM or privacy-safe framing.
-- Start from `assets/templates/stem-cv-preview-sample.md` when the user asks for a preview sample or wants to review the content before DOCX.
+- Start from `assets/templates/cv-template-stem.docx` if the user wants neutral STEM or privacy-safe framing.
+- Start from `assets/templates/cv-preview-stem.md` when the user asks for a preview sample or wants to review the content before DOCX.
 - Preserve a clean, readable, ATS-friendly format.
 - Avoid decorative portfolio-style formatting unless a design/portfolio program explicitly benefits from it.
 

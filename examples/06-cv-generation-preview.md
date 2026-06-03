@@ -15,9 +15,9 @@ This example shows how the skill turns a long technical resume into a concise ma
 3. Produce a source-entry triage table: keep / compress / omit / verify.
 4. Remove repeated, weak, overly personal, or non-program-relevant entries.
 5. Build an evidence-to-section map.
-6. Draft a concise CV preview using `taught-master-applications/assets/templates/stem-cv-preview-sample.md`.
+6. Draft a concise CV preview using `taught-master-applications/assets/templates/cv-preview-stem.md`.
 7. Ask the user to confirm content selection if facts, metrics, or privacy level are uncertain.
-8. If the user wants a file, convert the approved preview into DOCX using `assets/templates/stem-cv-template-fully-generic.docx`.
+8. If the user wants a file, convert the approved preview into DOCX using `assets/templates/cv-template-stem.docx`.
 
 ## Evidence Selection Logic
 
@@ -48,7 +48,7 @@ This example shows how the skill turns a long technical resume into a concise ma
 Use the reusable sample at:
 
 ```text
-taught-master-applications/assets/templates/stem-cv-preview-sample.md
+taught-master-applications/assets/templates/cv-preview-stem.md
 ```
 
 The preview is intentionally anonymized. Names, schools, companies, locations, exact dates, and metrics should be replaced only with approved user facts.

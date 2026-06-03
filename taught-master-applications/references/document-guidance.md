@@ -23,7 +23,7 @@ Do not invent facts. Build stronger framing from verified experiences, local fil
 
 For CV creation, anonymization, or program-specific tailoring, use `cv-generation-workflow.md`.
 
-Default reusable template: `assets/templates/stem-cv-template-fully-generic.docx`.
+Default reusable template: `assets/templates/cv-template-stem.docx`.
 
 Use this template when the user needs a privacy-safe taught-master application CV starting point. It is deliberately generic and STEM-oriented. It should not expose the user's original identity, design background, specific projects, competitions, school names, company names, tools, numeric scale, or recognizable achievements. When adapting it, fill only with user-approved facts and program-relevant evidence.
 

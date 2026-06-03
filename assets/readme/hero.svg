@@ -10,7 +10,7 @@
   <g font-family="Inter, PingFang SC, Microsoft YaHei, Arial, sans-serif">
     <rect x="56" y="48" width="1168" height="544" rx="28" fill="#FFFFFF" stroke="#E9E5DC"/>
     <rect x="96" y="88" width="132" height="34" rx="17" fill="#EDF3FF"/>
-    <text x="116" y="111" fill="#2F5FD0" font-size="15" font-weight="800" letter-spacing="1.6">CODEX SKILL</text>
+    <text x="116" y="111" fill="#2F5FD0" font-size="15" font-weight="800" letter-spacing="1.6">AGENT SKILL</text>
     <rect x="242" y="88" width="108" height="34" rx="17" fill="#F1F1EF"/>
     <text x="263" y="111" fill="#5F5E58" font-size="15" font-weight="800">Local-first</text>
 
